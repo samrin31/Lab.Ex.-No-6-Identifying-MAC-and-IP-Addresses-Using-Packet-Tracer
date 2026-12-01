@@ -1,5 +1,5 @@
 # Ex. No: 6 Identifying MAC and IP Addresses Using Packet Tracer
-# Date:
+# Date: 30.11.2026
 ________________________________________
 # Objective
 To use Cisco Packet Tracer simulation mode to capture and analyze MAC and IP address information for both local and remote network communication.
@@ -49,8 +49,14 @@ Switch1	000C:85CC:1DA7	00D0:D311:C788	N/A	N/A<br>
 ________________________________________
 # Output (Screenshots)
 •	PDU details for local communication<br>
+<img width="1600" height="929" alt="WhatsApp Image 2026-12-01 at 5 15 41 PM (1)" src="https://github.com/user-attachments/assets/c9f97a58-2d65-46a3-a6a1-2b1ac18398f7" />
+<img width="1600" height="929" alt="WhatsApp Image 2026-12-01 at 5 15 41 PM (2)" src="https://github.com/user-attachments/assets/7e686c41-85cb-489d-83aa-da0557c8e603" />
 •	PDU details for remote communication<br>
+<img width="1471" height="857" alt="WhatsApp Image 2026-12-01 at 5 15 41 PM (3)" src="https://github.com/user-attachments/assets/cae2ef98-982f-41bc-90d7-2fd3fef5ab89" />
+<img width="1572" height="902" alt="WhatsApp Image 2026-12-01 at 5 15 41 PM (4)" src="https://github.com/user-attachments/assets/841ef300-009d-4d85-a036-e0d24d388f84" />
 •	Tables showing MAC/IP changes through each device<br>
+<img width="1600" height="934" alt="WhatsApp Image 2026-12-01 at 5 15 41 PM" src="https://github.com/user-attachments/assets/cf9b5322-75e6-48d0-a157-a2d3de59face" />
+
 ________________________________________
 # Result
 Successfully captured and analyzed MAC and IP addresses for both local and remote communications. Verified that MAC addresses change at each hop while IP addresses remain constant from source to destination.
